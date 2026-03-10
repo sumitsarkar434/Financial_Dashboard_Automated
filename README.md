@@ -98,4 +98,4 @@ Note: The dashboard automatically updates whenever new financial data is receive
 * **LTV Calculation & Promotions:** Automatically compute Lifetime Value (LTV) per age group and display tailored promotions based on business rules.
 
 ## For questions, collaboration, or support, please reach out:
-Email: [nitinpatial111@gmail.com](mailto:nitinpatial111@gmail.com)
+Email: [sumitsarkar434@gmail.com](mailto:sumitsarkar434@gmail.com)
